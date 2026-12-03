@@ -3,5 +3,5 @@ repo: t4ngk1ng-droid/dsh-write-guard
 category: tools
 description: "Checks what an agent is about to write before it lands: scans the content, allows, asks or denies by severity, verifies the bytes on disk afterwards, and keeps a hash-chained audit log."
 added: 2026-12-03
-species: nautilus
+species: shark
 description_zh: "在 Agent 落笔前检查要写入的内容：按严重程度放行、询问或拒绝，写完读回核对字节，并保留哈希链审计记录。"
