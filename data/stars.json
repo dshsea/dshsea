@@ -1,58 +1,58 @@
 {
   "0xsline/awesome-deepseek-harness": {
-    "stars": 1433,
+    "stars": 1437,
     "created": "2026-08-11"
   },
   "42ch-dev/dsh-rust-sdk": {
-    "stars": 15,
+    "stars": 16,
     "created": "2026-08-16"
   },
   "alchaincyf/huashu-design": {
-    "stars": 32063,
+    "stars": 32127,
     "created": "2026-04-19"
   },
   "alchaincyf/nuwa-skill": {
-    "stars": 40166,
+    "stars": 40242,
     "created": "2026-04-05"
   },
   "anbeime/skill": {
-    "stars": 10350,
+    "stars": 10377,
     "created": "2026-02-02"
   },
   "anywhere-labs/dsh-desktop": {
-    "stars": 37518,
+    "stars": 37562,
     "created": "2026-08-13"
   },
   "awesome-dsh-plugin/awesome-dsh-plugin": {
-    "stars": 26491,
+    "stars": 26536,
     "created": "2026-08-13"
   },
   "bowenliang123/dsh-context": {
-    "stars": 5748,
+    "stars": 5761,
     "created": "2026-08-14"
   },
   "ccch1mneyyy/dsh-Go": {
-    "stars": 43833,
+    "stars": 46668,
     "created": "2026-10-25"
   },
   "ccch1mneyyy/dsh-TUI": {
-    "stars": 8883,
+    "stars": 8919,
     "created": "2026-08-13"
   },
   "crafter-station/petdex": {
-    "stars": 4413,
+    "stars": 4414,
     "created": "2026-05-02"
   },
   "dataelement/dsh-desktop": {
-    "stars": 20317,
+    "stars": 20498,
     "created": "2026-08-13"
   },
   "deepseek-ai/deepseek-harness": {
-    "stars": 293053,
+    "stars": 293532,
     "created": "2026-08-13"
   },
   "dsh-market/dsh-market": {
-    "stars": 14478,
+    "stars": 14533,
     "created": "2026-08-14"
   },
   "efrem-labs/niro-releases": {
@@ -60,27 +60,27 @@
     "created": "2026-09-25"
   },
   "elysia395/dsh-wallpaper-engine": {
-    "stars": 9287,
+    "stars": 9348,
     "created": "2026-08-16"
   },
   "esengine/DeepSeek-Reasonix": {
-    "stars": 35991,
+    "stars": 35986,
     "created": "2026-04-21"
   },
   "EverMind-AI/EverOS": {
-    "stars": 14083,
+    "stars": 14085,
     "created": "2025-10-28"
   },
   "Fei2411/DS-Bot": {
-    "stars": 10237,
+    "stars": 10311,
     "created": "2026-10-07"
   },
   "foryourhealth111-pixel/Vibe-Skills": {
-    "stars": 3867,
+    "stars": 3868,
     "created": "2026-02-22"
   },
   "imsai-sh/awesome-deepseek-harness-plugins": {
-    "stars": 427,
+    "stars": 429,
     "created": "2026-08-14"
   },
   "JimLiu/baoyu-design": {
@@ -92,39 +92,39 @@
     "created": "2026-11-12"
   },
   "lingfengQAQ/webnovel-writer": {
-    "stars": 8177,
+    "stars": 8185,
     "created": "2026-01-02"
   },
   "liustack/modlens": {
-    "stars": 5165,
+    "stars": 5166,
     "created": "2026-02-22"
   },
   "MemTensor/MemOS": {
-    "stars": 12618,
+    "stars": 12622,
     "created": "2025-07-06"
   },
   "MeteorNOX/DeepSeek-Balance-Whale-Widget": {
-    "stars": 7594,
+    "stars": 7599,
     "created": "2026-08-18"
   },
   "nexu-io/open-design": {
-    "stars": 111829,
+    "stars": 111958,
     "created": "2026-04-28"
   },
   "omdsh-dev/DSH-better-sidebar": {
-    "stars": 5460,
+    "stars": 5465,
     "created": "2026-08-07"
   },
   "openma-ai/deepseek-harness-acp": {
-    "stars": 73,
+    "stars": 74,
     "created": "2026-08-13"
   },
   "PC2005-cloud/dsh-pet": {
-    "stars": 7147,
+    "stars": 7166,
     "created": "2026-08-14"
   },
   "Q00/ouroboros": {
-    "stars": 6428,
+    "stars": 6432,
     "created": "2026-01-14"
   },
   "soolaugust/deepseek-harness-cli": {
@@ -136,19 +136,19 @@
     "created": "2026-11-20"
   },
   "T-Auto/dsh-ops": {
-    "stars": 6198,
+    "stars": 6213,
     "created": "2026-10-08"
   },
   "Tencent/BrowserSkill": {
-    "stars": 11035,
+    "stars": 11052,
     "created": "2026-06-22"
   },
   "titanwings/distilly": {
-    "stars": 27107,
+    "stars": 27114,
     "created": "2026-03-30"
   },
   "tt-a1i/archify": {
-    "stars": 107345,
+    "stars": 107862,
     "created": "2026-04-15"
   },
   "vbarter/dsh-plugin-registry": {
@@ -156,23 +156,23 @@
     "created": "2026-08-15"
   },
   "volcengine/OpenViking": {
-    "stars": 43487,
+    "stars": 43556,
     "created": "2026-01-05"
   },
   "walkinglabs/learn-harness-engineering": {
-    "stars": 27089,
+    "stars": 27114,
     "created": "2026-03-29"
   },
   "whiteguo233/OpenBiliClaw": {
-    "stars": 3908,
+    "stars": 3914,
     "created": "2026-03-07"
   },
   "yjh051108/dsh-routing-suite": {
-    "stars": 6993,
+    "stars": 6992,
     "created": "2026-08-14"
   },
   "zhu1090093659/dsh-web": {
-    "stars": 10789,
+    "stars": 10791,
     "created": "2026-08-12"
   }
 }
