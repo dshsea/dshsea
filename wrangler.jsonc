@@ -7,7 +7,7 @@
   "routes": [{ "pattern": "dshsea.com", "custom_domain": true }],
   "workers_dev": false,
   // Bottles and the leaderboard. Schema: worker/schema.sql
-  "d1_databases": [{ "binding": "DB", "database_name": "dshsea", "database_id": "6b9d8900-fb66-4349-8ccc-0c370aebcf16" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "dshsea", "database_id": "69916e31-c7c7-4102-b711-fbe1cf4fff5d" }],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
