@@ -1,0 +1,6 @@
+name: "DSH Detached Workspace"
+repo: liushimu/dsh-workspace-detached
+category: ui
+description: "Detach workspace and session navigation from the DeepSeek Harness sidebar into an independent, resizable Windows window. No DSH core patches."
+added: 2026-12-19
+description_zh: "把工作区与会话导航从 DSH 侧栏分离到可独立移动、调整大小的 Windows 窗口，无需修改 DSH 主程序。"
