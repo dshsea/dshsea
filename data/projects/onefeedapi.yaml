@@ -1,0 +1,6 @@
+name: "OneFeedAPI"
+repo: onefeedapi/dsh-onefeedapi
+category: tools
+description: "Connect DeepSeek Harness to OneFeedAPI to check prices and query public posts, creators and comments with per-call USD limits."
+description_zh: "在 DeepSeek Harness 中查询小红书、抖音等平台的公开内容，支持免费查价和单次限价。"
+added: 2026-12-15
