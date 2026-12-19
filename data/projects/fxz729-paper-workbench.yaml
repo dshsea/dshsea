@@ -1,0 +1,7 @@
+name: "Paper Workbench · 文献工作台"
+repo: fxz729/dsh-paper-workbench
+category: tools
+description: "Read and annotate PDFs in DeepSeek Harness. Translate papers in batches, compare editions side by side, chat per paper and connect a local Zotero library."
+description_zh: "在 DeepSeek Harness 中批量翻译 PDF、分屏对照原文与译文，按篇保存批注和对话，并与本机 Zotero 文库联动。"
+added: 2026-12-14
+author: fxz729
