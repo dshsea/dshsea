@@ -1,0 +1,7 @@
+name: "TokiLife · 朝夕见"
+repo: frameless-lab/tokilife
+category: apps
+description: "A local-first photo album for DeepSeek Harness. Install dsh-tokilife in DSH. The starter album needs no image-generation key."
+description_zh: "DSH 的本地视觉相册插件。在 DSH 添加 dsh-tokilife，内置相册无需生图 Key。"
+added: 2026-12-15
+species: pufferfish
