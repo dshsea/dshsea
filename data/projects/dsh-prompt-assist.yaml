@@ -1,0 +1,6 @@
+name: "DSH Prompt Assist"
+repo: iiijiashu/dsh-prompt-assist
+category: ui
+description: "Prompt enhancement and next-step suggestions in DeepSeek Harness, with four quick modes, skill and file references, and active-session model reuse."
+added: 2026-12-20
+species: pufferfish
