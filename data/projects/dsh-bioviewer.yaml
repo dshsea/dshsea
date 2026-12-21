@@ -1,0 +1,6 @@
+name: "dsh-bioviewer"
+repo: shuuul/dsh-bioviewer
+category: ui
+description: "View biomolecular structures, cryo-EM and crystallographic density maps, small molecules, marker models and MD trajectories from the filesystem inside DeepSeek Harness."
+description_zh: "在 DeepSeek Harness 侧边栏查看生物大分子结构、冷冻电镜与晶体学密度图、小分子、标记模型和 MD 轨迹。"
+added: 2026-12-21
