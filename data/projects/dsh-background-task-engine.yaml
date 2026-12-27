@@ -1,0 +1,6 @@
+name: "dsh-background-task-engine"
+repo: yzzshanyin-rgb/dsh-background-task-engine
+category: workflow
+description: "Persistent task management for DSH: reusable task templates, ordered steps, run history, progress tracking, recovery and native schedule integration. Install from npm."
+added: 2026-12-27
+description_zh: "DSH 持久化后台任务引擎：任务模板、顺序步骤、运行记录、进度追踪、异常恢复与原生定时联动。通过 npm 安装。"
