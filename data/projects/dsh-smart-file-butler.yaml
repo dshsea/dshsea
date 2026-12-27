@@ -1,0 +1,6 @@
+name: "dsh-smart-file-butler"
+repo: yzzshanyin-rgb/dsh-smart-file-butler
+category: tools
+description: "A local file manager for DSH: scan, search, classify and find duplicates; preview, approve and undo file moves. npm build for Apple Silicon macOS 14+."
+added: 2026-12-27
+description_zh: "DSH 智能本地文件管家：扫描、搜索、分类、查重、整理预览，文件移动需人工确认并支持撤销。npm 安装包面向 Apple Silicon macOS 14+。"
