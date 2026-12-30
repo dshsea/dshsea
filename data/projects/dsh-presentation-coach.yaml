@@ -1,0 +1,6 @@
+name: PPT Presentation Coach
+repo: gqy20/dsh-presentation-coach
+category: tools
+description: Build editable PowerPoint slides from text, rehearse with live captions and slide-aware questions, then send a question back to chat to revise the slide and speaker notes.
+description_zh: 从文字生成可编辑的 PowerPoint，试讲时根据已展示的页面和发言提出追问，再把问题带回对话修改原页和讲稿。
+added: 2026-12-30
