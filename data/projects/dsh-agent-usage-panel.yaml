@@ -1,0 +1,6 @@
+name: "Agent Usage Panel"
+repo: nihaomengi/dsh-agent-usage-panel
+category: tools
+description: "Explore DeepSeek Harness costs, tokens and cache hits by project, conversation, subtask and request. Filter by minute, convert currencies, check balances and refresh prices daily."
+description_zh: "从项目、对话和子任务追到单次请求，核对各模型的 Token、缓存与预估费用，支持按分钟筛选、币种换算、余额查询和每日价格更新。"
+added: 2027-01-01
