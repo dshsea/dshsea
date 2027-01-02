@@ -1,0 +1,7 @@
+name: "DSH Workspace Config Plugin"
+repo: ai-acexy/dsh-workspace-config-plugin
+category: tools
+description: "Configure MCP servers per workspace in DeepSeek Harness and start them on demand from chat. New chats reuse the model and reasoning level you chose for that workspace."
+added: 2027-01-02
+species: narwhal
+description_zh: "在 DeepSeek Harness 中为每个工作区单独配置 MCP 服务，在对话中按需启动。新对话会沿用该工作区上次选择的模型和推理等级。"
